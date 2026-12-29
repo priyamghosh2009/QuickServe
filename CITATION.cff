@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use QuickServe in your project, research, or educational work, please cite it as follows."
+title: "QuickServe"
+abstract: "QuickServe is a lightweight static Windows Service designed to help students practice frontend development by hosting static websites from the D:\\Websites directory at localhost:5000."
+type: software
+authors:
+  - family-names: Ghosh
+    given-names: Priyam
+    email: priyamghosh2009@outlook.com
+    orcid: "https://orcid.org/0009-006-8619-349X"
+version: 0.1.0
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/priyamghosh2009/QuickServe"
+keywords:
+  - QuickServe
+  - Windows Service
+  - Static Web Hosting
+  - Frontend Development
+  - HTML
+  - CSS
+  - JavaScript
+  - Student Development
