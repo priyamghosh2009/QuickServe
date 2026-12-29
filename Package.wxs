@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+
+    <Package
+        Name="QuickServe"
+        Manufacturer="Priyam Ghosh"
+        Version="0.1.0"
+        UpgradeCode="A81D3F22-9B6C-4C1A-A812-123456789ABC"
+        Language="1033"
+        Scope="perMachine">
+         <Icon Id="QuickServeIcon" SourceFile="icon/logo.ico"/>
+         <Property Id="ARPPRODUCTICON" Value="QuickServeIcon"/>
+
+        <MajorUpgrade
+            DowngradeErrorMessage="A newer version of QuickServe HTTP Server is already installed."/>
+
+        <MediaTemplate EmbedCab="yes"/>
+
+        <StandardDirectory Id="ProgramFiles64Folder">
+            <Directory Id="INSTALLDIR" Name="QuickServe"/>
+        </StandardDirectory>
+
+        <Feature Id="MainFeature" Title="QuickServe HTTP Server" Level="1">
+            <ComponentGroupRef Id="QuickServeComponents"/>
+        </Feature>
+
+    </Package>
+
+    <Fragment>
+
+        <ComponentGroup Id="QuickServeComponents" Directory="INSTALLDIR">
+
+            <Component Id="QuickServeServiceComponents"
+                       Guid="B92D3F22-9B6C-4C1A-A812-123456789ABC">
+<File
+    Id="QuickServeExecutable"
+    Source="server.exe"
+    KeyPath="yes"/>
+
+<ServiceInstall
+    Id="QuickServeServiceInstall"
+    Name="QuickServe"
+    DisplayName="QuickServe HTTP Server"
+    Description="QuickServe static HTTP website hosting service."
+    Type="ownProcess"
+    Start="auto"
+    ErrorControl="normal"
+    Account="LocalSystem"/>
+
+                <ServiceControl
+                    Id="QuickServeServiceControl"
+                    Name="QuickServe"
+                    Start="install"
+                    Stop="both"
+                    Remove="uninstall"
+                    Wait="yes"/>
+
+            </Component>
+
+        </ComponentGroup>
+
+    </Fragment>
+
+</Wix>
