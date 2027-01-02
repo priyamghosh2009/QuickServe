@@ -5,25 +5,25 @@
 
 QuickServe is a lightweight Windows Service designed to help students get started with frontend development without worrying about configuring web servers or setting up complex development environments.
 
-It allows students to write and organize their static frontend code inside a dedicated `D:\Websites` directory and instantly access their projects through a browser using localhost.
+It allows students to write and organize their static frontend code inside a dedicated `C:\Websites` directory and instantly access their projects through a browser using localhost.
 
 ## ✨ Features
 
-- **Simple Project Hosting:** Host static websites directly from the `D:\Websites` directory.
+- **Simple Project Hosting:** Host static websites directly from the `C:\Websites` directory.
 - **No Complex Configuration:** No need to manually configure IIS, Apache, or other web servers.
 - **Windows Service:** Runs as a Windows Service, making hosting available in the background.
-- **Folder-Based Routing:** Each folder inside `D:\Websites` is accessible through its own URL.
+- **Folder-Based Routing:** Each folder inside `C:\Websites` is accessible through its own URL.
 - **Student Friendly:** Provides a simple environment for practicing HTML, CSS, JavaScript, and other frontend technologies.
 - **Local Development:** Websites are accessible through localhost without requiring an internet connection.
 
 ## 📁 Project Directory Structure
 
-QuickServe uses `D:\Websites` as its root directory.
+QuickServe uses `C:\Websites` as its root directory.
 
 Students can create individual folders for their frontend projects.
 
 ```text
-D:\Websites
+C:\Websites
 │
 ├── portfolio
 │   ├── index.html
@@ -74,7 +74,7 @@ Simply create a folder, add your static frontend files, and open the correspondi
 Navigate to:
 
 ```text
-D:\Websites
+C:\Websites
 ```
 
 Create a folder for your project.
@@ -82,7 +82,7 @@ Create a folder for your project.
 For example:
 
 ```text
-D:\Websites\my-first-website
+C:\Websites\my-first-website
 ```
 
 ### 2. Write Your Frontend Code
@@ -137,7 +137,7 @@ QuickServe is intended for static frontend development. Students can use:
 |---|---|
 | Application Name | QuickServe |
 | Application Type | Static Windows Service |
-| Hosting Directory | `D:\Websites` |
+| Hosting Directory | `C:\Websites` |
 | Host | `localhost` |
 | Port | `5000` |
 | URL Pattern | `http://localhost:5000/<folder-name>/` |

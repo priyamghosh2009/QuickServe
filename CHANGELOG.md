@@ -3,6 +3,14 @@
 
 All notable changes to QuickServe will be documented in this file.
 
+### [0.1.1] - Updated Release
+
+**Updated public release of QuickServe**
+
+- Changed the Directory of Hosting from `D:\Websites` to `C:\Websites`
+- Improved accessibility for students using Windows by choosing the commonly available C:\ drive as the default hosting location.
+
+
 ### [0.1.0] - Initial Release
 
 **First public release of QuickServe.**
