@@ -4,7 +4,7 @@
     <Package
         Name="QuickServe"
         Manufacturer="Priyam Ghosh"
-        Version="0.1.0"
+        Version="0.1.1"
         UpgradeCode="A81D3F22-9B6C-4C1A-A812-123456789ABC"
         Language="1033"
         Scope="perMachine">
