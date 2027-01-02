@@ -7,7 +7,8 @@ The following versions of QuickServe are currently supported with security updat
 
 | Version | Supported |
 |---|---|
-| 0.1.0 | ✅ |
+| 0.1.1 | :white_check_mark: |
+| 0.1.0 | :white_check_mark: |
 
 ## Reporting a Vulnerability
 
@@ -41,7 +42,7 @@ After receiving a vulnerability report:
 Users of QuickServe are encouraged to:
 
 - Keep QuickServe updated to the latest supported version.
-- Avoid placing sensitive information inside the `D:\Websites` directory.
+- Avoid placing sensitive information inside the `C:\Websites` directory.
 - Use QuickServe only in trusted local development environments.
 - Report suspicious behavior or potential security vulnerabilities.
 
