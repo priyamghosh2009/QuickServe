@@ -10,7 +10,7 @@
 #define BUFFER_SIZE 8192
 #define PATH_SIZE 4096
 #define SERVICE_NAME "QuickServe"
-#define WEBSITE_ROOT "D:\\Websites"
+#define WEBSITE_ROOT "C:\\Websites"
 #define DEFAULT_PAGE "index.html"
 SERVICE_STATUS serviceStatus;
 SERVICE_STATUS_HANDLE statusHandle;
